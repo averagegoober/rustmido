@@ -1,0 +1,24 @@
+[build-system]
+requires=["maturin>=1.10,<2"]
+build-backend="maturin"
+
+[project]
+name="rustmido"
+version="0.1.0"
+requires-python=">=3.10"
+dependencies=["mido>=1.3.3,<2"]
+
+description = "Rust-backed MIDI file processing for Python with lazy mido messages and parallel batch statistics"
+readme = "README.md"
+keywords = ["midi", "mido", "rust", "pyo3", "music-information-retrieval"]
+
+[project.urls]
+Repository = "https://github.com/averagegoober/rustmido"
+Issues = "https://github.com/averagegoober/rustmido/issues"
+Benchmarks = "https://github.com/averagegoober/rustmido/blob/main/BENCHMARKS.md"
+
+[tool.maturin]
+python-source="python"
+module-name="rustmido._native"
+features=["python"]
+
